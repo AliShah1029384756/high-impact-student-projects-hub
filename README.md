@@ -1,90 +1,50 @@
-# High-Impact Student Projects — Learning Guides & Resources
+# High-Impact Student Projects Hub
 
-58+ curated learning guides and high-impact student projects. Choose your path: beginner fundamentals, interview preparation, FAST-NUCES curriculum, or AI/ML specialization.
+Curated learning and execution hub with 58+ guides across beginner growth, interview preparation, FAST curriculum support, and AI/ML specialization.
 
 ## Overview
 
-A comprehensive collection of learning guides designed to help students navigate their development journey. With 58+ guides organized into 4 distinct learning paths, you'll find resources tailored to your current level and career goals.
+This repository is a structured gateway for students who want practical direction, not random resource lists. Content is grouped by clear outcomes so learners can pick a path and execute with consistency.
 
-## Learning Paths
+## Paths
 
-Choose the path that matches your goals and current level:
-
-### 🌱 Beginner Path (12+ Guides)
-Start from fundamentals. Learn programming basics, problem-solving strategies, web development essentials, and core CS concepts.
-
-### 💼 Interview Prep (18+ Guides)
-Prepare for tech interviews with focused guides on Data Structures & Algorithms, system design, common interview questions, behavioral prep, and company-specific resources.
-
-### 📚 FAST-NUCES Curriculum (15+ Guides)
-Align with your university coursework. Guides for each semester, course-specific materials, lab work, assignment strategies, and resources for FAST courses.
-
-### 🤖 AI/ML Specialization (15+ Guides)
-Deep dive into artificial intelligence and machine learning. Neural networks, natural language processing, computer vision, deep learning frameworks, and research papers.
-
-## Guide Categories
-
-Browse guides across 30+ topics:
-
-- **Fundamentals** - Programming basics, algorithms, data structures
-- **Web Development** - Frontend, backend, full-stack, modern frameworks
-- **System Design** - Architecture, scalability, distributed systems
-- **Data Science & ML** - Python, statistics, machine learning, neural networks
-- **Databases** - SQL, NoSQL, schema design, query optimization
-- **DevOps** - Docker, Kubernetes, CI/CD, cloud platforms
-- **Security** - Security principles, cryptography, secure coding
-- **Career Guidance** - Resume building, interviewing, job search strategies
-- **And more!** - Mobile development, testing, open source contribution
+- Beginner Path: fundamentals, coding discipline, and project execution
+- Interview Path: DSA, system design, and preparation strategy
+- FAST Curriculum Path: semester-aligned support resources
+- AI/ML Path: specialization guides and applied learning material
 
 ## Features
 
-- **58+ Comprehensive Guides** - Each with detailed explanations and resources
-- **4 Customizable Paths** - Choose based on your goals and experience
-- **Curated Resources** - Links to best-in-class tutorials, books, and tools
-- **Project Ideas** - Practical assignments for each topic
-- **Community Focused** - Built for and by learners
-
-## Stats
-
-- **58+ Guides** across all categories
-- **4 Main Learning Paths** with specialized focus
-- **30+ Sub-topics** and specialized areas
-- **100+ External Resources** curated and vetted
+- 58+ curated guides and references
+- Outcome-based path navigation
+- Practical execution orientation for students
+- Community-extendable educational content
 
 ## Quick Links
 
-- [View All Guides on GitHub](https://github.com/AliShah1029384756/high-impact-student-projects)
-- [Live Learning Hub](https://alishah1029384756.github.io/high-impact-student-projects-hub/)
-- [Back to Portfolio](https://alishah1029384756.github.io/AliShah1029384756/)
+- [Live Hub](https://alishah1029384756.github.io/high-impact-student-projects-hub/)
+- [Guide Repository](https://github.com/AliShah1029384756/high-impact-student-projects)
+- [Portfolio Home](https://alishah1029384756.github.io/AliShah1029384756/)
 
-## Getting Started
+## Usage
 
-1. Visit the [learning hub](https://alishah1029384756.github.io/high-impact-student-projects-hub/)
-2. Choose your learning path (Beginner, Interview, FAST, or AI/ML)
-3. Browse available guides in your category
-4. Click any guide to access detailed content and resources
-5. Follow project ideas and apply your learning
-
-## How to Use These Guides
-
-- **Beginners** - Start with "Beginner Path," follow guides sequentially
-- **Interview Seekers** - Use "Interview Prep" path, focus on DSA and system design
-- **FAST Students** - Follow "FAST Curriculum" path aligned with semester schedule
-- **AI Enthusiasts** - Explore "AI/ML Specialization" for deep learning content
-
-## Tags
-
-`learning` `guides` `education` `fastnu ces` `coding` `interview-prep` `webdev` `datascience` `ai-ml` `career`
+1. Pick one path based on your current goal.
+2. Follow guides sequentially for that path.
+3. Apply outputs to real coursework or portfolio projects.
 
 ## Contributing
 
-Have a guide suggestion or want to contribute? Feedback and contributions welcome!
+Suggestions for better guides and references are welcome. Open an issue first if your change modifies path structure.
 
-## About
+## License
 
-Created as a comprehensive learning resource for students at all levels. Whether you're just starting your coding journey or preparing for technical interviews, these guides are designed to support your growth as a developer.
+MIT License. See [LICENSE](LICENSE).
 
----
+## Contact
 
-**Author**: [Ali Shah](https://alishah1029384756.github.io/)  
-**License**: MIT | **Status**: Actively Maintained
+- Maintainer: Syed Muhammad Ali Naqvi
+- GitHub: https://github.com/AliShah1029384756
+- Email: shahyed99@gmail.com
+- LinkedIn: https://linkedin.com/in/ali-naqvi-1a9576331
+
+Last updated: April 2026
