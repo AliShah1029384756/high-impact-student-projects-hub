@@ -5,8 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>High-Impact Student Projects — Learning Guides & Resources</title>
 <meta name="description" content="58+ curated learning guides and high-impact student projects. Choose your path: beginner, interview prep, FAST student guide, or AI learner.">
+<meta name="title" content="Ali Shah | Full Stack Developer & FAST NUCES Portfolio">
+<meta name="keywords" content="FAST NUCES Resources, CS Student Portfolio, Full Stack Developer Lahore, Campus+ FAST, Data Structures Notes, Web Development Roadmap">
+<meta name="author" content="Ali Shah">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 <style>
   :root {
     --bg: #0a0a0f;
@@ -24,6 +28,16 @@
     --font-display: 'Syne', sans-serif;
     --font-mono: 'JetBrains Mono', monospace;
     --font-body: 'Instrument Sans', sans-serif;
+  }
+  html[data-theme='light'] {
+    --bg: #f7fafc;
+    --surface: #edf3fa;
+    --surface2: #e2eaf5;
+    --border: #0f172a1a;
+    --border-bright: #0f172a2e;
+    --text: #0f172a;
+    --text-muted: #5b6b82;
+    --text-dim: #334155;
   }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
@@ -86,6 +100,17 @@
     transition: all 0.2s;
   }
   .nav-cta:hover { background: #d97706; }
+  .theme-toggle {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border-bright);
+    border-radius: 999px;
+    padding: 0.34rem 0.72rem;
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    cursor: pointer;
+  }
+  .theme-toggle:hover { border-color: var(--accent4); color: var(--accent4); }
 
   .hero {
     min-height: 100vh;
@@ -287,6 +312,153 @@
     text-transform: uppercase;
   }
 
+  .guide-tools {
+    padding: 2.2rem;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .tools-shell {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 1.2rem;
+    align-items: start;
+  }
+  .search-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  .search-label {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    color: var(--accent4);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .guide-search {
+    width: 100%;
+    background: var(--bg);
+    border: 1px solid var(--border-bright);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 0.75rem 0.9rem;
+    font-size: 0.9rem;
+    outline: none;
+  }
+  .guide-search:focus {
+    border-color: var(--accent4);
+  }
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .tag-btn {
+    border: 1px solid var(--border-bright);
+    background: var(--surface2);
+    color: var(--text-dim);
+    border-radius: 999px;
+    padding: 0.3rem 0.7rem;
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  .tag-btn.is-active,
+  .tag-btn:hover {
+    color: #0a0a0f;
+    background: var(--accent4);
+    border-color: var(--accent4);
+  }
+  .quick-picks {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 0.9rem;
+  }
+  .quick-picks h3 {
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    margin-bottom: 0.6rem;
+  }
+  .quick-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .quick-links a {
+    text-decoration: none;
+    font-size: 0.72rem;
+    font-family: var(--font-mono);
+    padding: 0.28rem 0.58rem;
+    border-radius: 6px;
+    border: 1px solid rgba(245,158,11,0.25);
+    color: var(--accent4);
+    background: rgba(245,158,11,0.07);
+  }
+  .guide-hidden {
+    display: none;
+  }
+  .filter-meta {
+    margin-top: 0.5rem;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  .markdown-viewer {
+    background: var(--bg);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 2.2rem 2rem;
+  }
+  .viewer-tools {
+    max-width: 1100px;
+    margin: 0 auto 1rem;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.7rem;
+  }
+  .viewer-input {
+    width: 100%;
+    border: 1px solid var(--border-bright);
+    background: var(--surface2);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 0.75rem 0.9rem;
+    font-size: 0.9rem;
+    outline: none;
+  }
+  .viewer-input:focus { border-color: var(--accent4); }
+  .viewer-list {
+    max-width: 1100px;
+    margin: 0 auto 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .viewer-chip {
+    border: 1px solid rgba(245,158,11,0.3);
+    background: rgba(245,158,11,0.08);
+    color: var(--accent4);
+    border-radius: 999px;
+    padding: 0.22rem 0.62rem;
+    font-size: 0.68rem;
+    font-family: var(--font-mono);
+    cursor: pointer;
+  }
+  #guide-display-area {
+    max-width: 1100px;
+    margin: 0 auto;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    padding: 1.2rem;
+  }
+
   .btn-primary {
     display: inline-flex; align-items: center; gap: 0.5rem;
     background: var(--accent4);
@@ -300,6 +472,21 @@
     transition: all 0.2s;
   }
   .btn-primary:hover { background: #d97706; transform: translateY(-2px); }
+
+  .cta-buttons-row {
+    text-align: center;
+    display: flex;
+    gap: 0.8rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .ecosystem-note {
+    margin-top: 1.4rem;
+    text-align: center;
+    color: var(--text-dim);
+    font-size: 0.88rem;
+  }
 
   footer {
     padding: 3rem 2rem;
@@ -315,6 +502,8 @@
     .hero h1 { font-size: 2.5rem; }
     .hero-stats { gap: 2rem; }
     section { padding: 3rem 1.5rem; }
+    .guide-tools { padding: 1.4rem 1.5rem; }
+    .tools-shell { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -324,6 +513,7 @@
   <a href="https://alishah1029384756.github.io/AliShah1029384756/" class="nav-logo">
     <span class="dot"></span> Ali Shah
   </a>
+  <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle color mode">Light Mode</button>
   <a href="https://alishah1029384756.github.io/AliShah1029384756/sites.html" class="nav-cta">Open Sites Directory</a>
 </nav>
 
@@ -353,6 +543,32 @@
     </div>
   </div>
 </div>
+
+<section class="guide-tools" aria-label="Guide Explorer Controls">
+  <div class="tools-shell">
+    <div class="search-wrap">
+      <label for="guideSearch" class="search-label">Find By Topic</label>
+      <input id="guideSearch" class="guide-search" type="text" placeholder="Search guides: web, ai, system design, interview...">
+      <div class="tag-row" id="tagRow">
+        <button type="button" class="tag-btn is-active" data-filter="all">All</button>
+        <button type="button" class="tag-btn" data-filter="fundamentals">Fundamentals</button>
+        <button type="button" class="tag-btn" data-filter="interview">Interview</button>
+        <button type="button" class="tag-btn" data-filter="web">Web</button>
+        <button type="button" class="tag-btn" data-filter="ai">AI/ML</button>
+      </div>
+      <div class="filter-meta" id="filterMeta">Showing all guides</div>
+    </div>
+    <aside class="quick-picks">
+      <h3>Quick Start Picks</h3>
+      <div class="quick-links">
+        <a href="guides/getting-started.html">Start Here</a>
+        <a href="guides/web-development.html">Web Path</a>
+        <a href="guides/problem-solving.html">Interview Base</a>
+        <a href="guides/machine-learning.html">AI Track</a>
+      </div>
+    </aside>
+  </div>
+</section>
 
 <section id="paths" style="background: var(--surface);">
   <div class="container">
@@ -401,68 +617,77 @@
       <p class="section-desc">Browse all available guides across every category. Each guide is detailed with resources, projects, and learning outcomes.</p>
     </div>
     <div class="guides-grid">
-      <a href="guides/getting-started.html" class="guide-card">
+      <a href="guides/getting-started.html" class="guide-card" data-tags="fundamentals beginner roadmap">
         <div class="guide-icon">🚀</div>
         <div class="guide-title">Getting Started</div>
         <div class="guide-category">Fundamentals</div>
       </a>
-      <a href="guides/problem-solving.html" class="guide-card">
+      <a href="guides/problem-solving.html" class="guide-card" data-tags="interview dsa problem-solving">
         <div class="guide-icon">📝</div>
         <div class="guide-title">Problem Solving</div>
         <div class="guide-category">Skills</div>
       </a>
-      <a href="guides/system-design.html" class="guide-card">
+      <a href="guides/system-design.html" class="guide-card" data-tags="interview architecture backend advanced">
         <div class="guide-icon">⚙️</div>
         <div class="guide-title">System Design</div>
         <div class="guide-category">Advanced</div>
       </a>
-      <a href="guides/web-development.html" class="guide-card">
+      <a href="guides/web-development.html" class="guide-card" data-tags="web frontend backend projects">
         <div class="guide-icon">💻</div>
         <div class="guide-title">Web Development</div>
         <div class="guide-category">Projects</div>
       </a>
-      <a href="guides/data-science.html" class="guide-card">
+      <a href="guides/data-science.html" class="guide-card" data-tags="data analytics ai ml">
         <div class="guide-icon">📊</div>
         <div class="guide-title">Data Science</div>
         <div class="guide-category">Specialization</div>
       </a>
-      <a href="guides/machine-learning.html" class="guide-card">
+      <a href="guides/machine-learning.html" class="guide-card" data-tags="ai ml deep-learning specialization">
         <div class="guide-icon">🤖</div>
         <div class="guide-title">Machine Learning</div>
         <div class="guide-category">AI/ML</div>
       </a>
-      <a href="guides/security.html" class="guide-card">
+      <a href="guides/security.html" class="guide-card" data-tags="security cybersecurity advanced">
         <div class="guide-icon">🔒</div>
         <div class="guide-title">Security</div>
         <div class="guide-category">Advanced</div>
       </a>
-      <a href="guides/mobile-development.html" class="guide-card">
+      <a href="guides/mobile-development.html" class="guide-card" data-tags="mobile android ios app">
         <div class="guide-icon">📱</div>
         <div class="guide-title">Mobile Dev</div>
         <div class="guide-category">Specialization</div>
       </a>
-      <a href="guides/architecture.html" class="guide-card">
+      <a href="guides/architecture.html" class="guide-card" data-tags="architecture system-design scalability">
         <div class="guide-icon">🏗️</div>
         <div class="guide-title">Architecture</div>
         <div class="guide-category">Advanced</div>
       </a>
-      <a href="guides/devops.html" class="guide-card">
+      <a href="guides/devops.html" class="guide-card" data-tags="devops cicd docker cloud">
         <div class="guide-icon">🔧</div>
         <div class="guide-title">DevOps</div>
         <div class="guide-category">Specialization</div>
       </a>
-      <a href="guides/open-source.html" class="guide-card">
+      <a href="guides/open-source.html" class="guide-card" data-tags="open-source collaboration github">
         <div class="guide-icon">📚</div>
         <div class="guide-title">Open Source</div>
         <div class="guide-category">Community</div>
       </a>
-      <a href="guides/career-path.html" class="guide-card">
+      <a href="guides/career-path.html" class="guide-card" data-tags="career interview roadmap growth">
         <div class="guide-icon">🎓</div>
         <div class="guide-title">Career Path</div>
         <div class="guide-category">Guidance</div>
       </a>
     </div>
   </div>
+</section>
+
+<section class="markdown-viewer" aria-label="GitHub markdown viewer">
+  <div class="viewer-tools">
+    <input id="guideTitleSearch" class="viewer-input" type="search" placeholder="Search 58 guides then load README: e.g. dsa, os, compiler">
+    <button id="loadGuideDefault" type="button" class="btn-primary">Load Sample Guide</button>
+  </div>
+  <div id="guideTitleResults" class="viewer-list"></div>
+  <div id="guide-display-area">Select a guide above to load markdown content.</div>
 </section>
 
 <section style="background: var(--surface);">
@@ -472,18 +697,90 @@
       <h2 class="section-title">Access All <span>Resources</span></h2>
       <p class="section-desc">View the complete collection of guides, projects, and learning materials on GitHub.</p>
     </div>
-    <div style="text-align: center;">
+    <div class="cta-buttons-row">
       <a href="https://github.com/AliShah1029384756/high-impact-student-projects" class="btn-primary">
         Browse All Guides →
       </a>
+      <a href="https://alishah1029384756.github.io/educore-open-learning-hub/" class="btn-secondary">
+        Open EduCore Hub →
+      </a>
+      <a href="https://alishah1029384756.github.io/AliShah1029384756/sites.html" class="btn-secondary">
+        Full Portfolio Ecosystem →
+      </a>
+    </div>
+    <div class="ecosystem-note">
+      This hub is part of a broader educational portfolio ecosystem: University Projects Hub, Web Dev Learning Hub,
+      FAST-NUCES Resources Hub, and EduCore Open Learning Hub.
     </div>
   </div>
 </section>
 
 <footer>
   <p>High-Impact Student Projects | <a href="https://github.com/AliShah1029384756" style="color: var(--accent4); text-decoration: none;">@AliShah1029384756</a></p>
-  <p style="margin-top: 0.5rem; color: var(--text-muted); font-size: 0.75rem;">Curated learning paths | Self-paced education</p>
+  <p style="margin-top: 0.5rem; color: var(--text-muted); font-size: 0.75rem;">Curated learning paths | Self-paced education | Last verified: Apr 2026</p>
 </footer>
+
+<script>
+  const THEME_KEY = 'ali-hub-theme';
+  const themeToggle = document.getElementById('themeToggle');
+  function setTheme(mode) {
+    const theme = mode === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', theme);
+    if (themeToggle) themeToggle.textContent = theme === 'light' ? 'Dark Mode' : 'Light Mode';
+  }
+  setTheme(localStorage.getItem(THEME_KEY) || 'dark');
+  themeToggle?.addEventListener('click', () => {
+    const current = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+    const next = current === 'light' ? 'dark' : 'light';
+    setTheme(next);
+    localStorage.setItem(THEME_KEY, next);
+  });
+
+  const searchInput = document.getElementById('guideSearch');
+  const tags = document.querySelectorAll('.tag-btn');
+  const cards = document.querySelectorAll('.guide-card');
+  const filterMeta = document.getElementById('filterMeta');
+  let activeFilter = 'all';
+
+  function applyFilters() {
+    const query = (searchInput.value || '').trim().toLowerCase();
+    let visible = 0;
+
+    cards.forEach((card) => {
+      const title = card.querySelector('.guide-title').textContent.toLowerCase();
+      const bag = (card.dataset.tags || '').toLowerCase();
+      const category = card.querySelector('.guide-category').textContent.toLowerCase();
+      const textMatch = !query || title.includes(query) || bag.includes(query);
+      const tagMatch = activeFilter === 'all' || bag.includes(activeFilter) || category.includes(activeFilter);
+      const show = textMatch && tagMatch;
+      card.classList.toggle('guide-hidden', !show);
+      if (show) visible += 1;
+    });
+
+    filterMeta.textContent = visible === cards.length
+      ? 'Showing all guides'
+      : 'Showing ' + visible + ' of ' + cards.length + ' guides';
+  }
+
+  tags.forEach((tag) => {
+    tag.addEventListener('click', () => {
+      tags.forEach((btn) => btn.classList.remove('is-active'));
+      tag.classList.add('is-active');
+      activeFilter = tag.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+  applyFilters();
+
+  window.addEventListener('load', () => {
+    if (window.initGuideViewer) {
+      window.initGuideViewer();
+    }
+  });
+</script>
+<script src="guide-viewer.js"></script>
 
 </body>
 </html>

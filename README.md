@@ -25,6 +25,19 @@ This repository is a structured gateway for students who want practical directio
 - [Live Hub](https://alishah1029384756.github.io/high-impact-student-projects-hub/)
 - [Guide Repository](https://github.com/AliShah1029384756/high-impact-student-projects)
 - [Portfolio Home](https://alishah1029384756.github.io/AliShah1029384756/)
+- [EduCore Open Learning Hub](https://alishah1029384756.github.io/educore-open-learning-hub/)
+- [Full Portfolio Sites Hub](https://alishah1029384756.github.io/AliShah1029384756/sites.html)
+
+## Portfolio Ecosystem Context
+
+This hub is integrated into a full learning ecosystem maintained by the same profile:
+
+- University Projects Hub: https://alishah1029384756.github.io/university-course-projects-hub/
+- Web Dev Learning Hub: https://alishah1029384756.github.io/web-dev-learning-hub/
+- FAST-NUCES Resources Hub: https://alishah1029384756.github.io/fast-nuces-resources/
+- EduCore Open Learning Hub: https://alishah1029384756.github.io/educore-open-learning-hub/
+
+Together, these sites cover project execution, curriculum pathways, academic support, and open educational resources.
 
 ## Usage
 
