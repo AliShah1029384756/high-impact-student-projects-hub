@@ -58,6 +58,6 @@ MIT License. See [LICENSE](LICENSE).
 - Maintainer: Syed Muhammad Ali Naqvi
 - GitHub: https://github.com/AliShah1029384756
 - Email: shahyed99@gmail.com
-- LinkedIn: https://linkedin.com/in/ali-naqvi-1a9576331
+- LinkedIn: https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331
 
 Last updated: April 2026
