@@ -1,6 +1,6 @@
 # High-Impact Student Projects Hub
 
-Curated learning and execution hub with 58+ guides across beginner growth, interview preparation, FAST curriculum support, and AI/ML specialization.
+Curated learning and execution hub across beginner growth, interview preparation, FAST curriculum support, and AI/ML specialization. The displayed guide totals are being reconciled against individually mapped content before being treated as verified counts.
 
 ## Overview
 
@@ -15,7 +15,7 @@ This repository is a structured gateway for students who want practical directio
 
 ## Features
 
-- 58+ curated guides and references
+- Four learning paths with guide cards and resource references; exact individually mapped guide count is under reconciliation
 - Outcome-based path navigation
 - Practical execution orientation for students
 - Community-extendable educational content
@@ -60,4 +60,4 @@ MIT License. See [LICENSE](LICENSE).
 - Email: shahyed99@gmail.com
 - LinkedIn: https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331
 
-Last updated: April 2026
+Documentation review: December 25, 2026 (static source/tree review only; no browser, live Markdown fetch, mobile or accessibility QA performed).
